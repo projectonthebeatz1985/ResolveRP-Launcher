@@ -57,7 +57,7 @@ class ResolveLauncher:
         self.root.geometry("1060x700")
         self.root.minsize(900, 620)
         self.root.configure(bg=BG)
-        self.root.option_add("*Font", "Segoe UI")
+        self.root.option_add("*Font", "TkDefaultFont")
         self.server_text = tk.StringVar(value="CHECKING SERVER...")
         self.players_text = tk.StringVar(value="Player count loading")
         self.update_text = tk.StringVar(value=f"Launcher v{APP_VERSION}")
